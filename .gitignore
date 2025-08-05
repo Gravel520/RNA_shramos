@@ -1,6 +1,6 @@
 # Ignorar carpetas de entorno virtual
 env/
-.env/
+.venv/
 
 # Ignorar archivos temporales y cachés
 __pycache__/
